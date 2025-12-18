@@ -1,2 +1,2 @@
-# my-react-website
-A responsive World Currency Converter web app that lets users convert any global currency with real-time exchange rates. Includes country flags in currency dropdowns, clean UI, smooth animations, and simple frontend implementation using HTML, CSS, and JavaScript.
+# my-react-websit
+From Code to Cravings 🍔 | Built this fully responsive food delivery platform using React JS. Smooth state management, lightning-fast rendering, and a UI that tastes as good as it looks.
